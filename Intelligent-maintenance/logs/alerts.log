@@ -1,0 +1,15 @@
+[2025-11-07 16:41:19] ALERT: System errors found since last check:
+    [    0.000000] Command line: initrd=\initrd.img WSL_ROOT_INIT=1 panic=-1 nr_cpus=12 hv_utils.timesync_implicit=1 console=hvc0 debug pty.legacy_count=0 WSL_ENABLE_CRASH_DUMP=1
+    [    0.077352] Kernel command line: initrd=\initrd.img WSL_ROOT_INIT=1 panic=-1 nr_cpus=12 hv_utils.timesync_implicit=1 console=hvc0 debug pty.legacy_count=0 WSL_ENABLE_CRASH_DUMP=1
+    [    0.212923] Failed to register legacy timer interrupt
+    [    0.348959] ACPI: _OSC evaluation for CPUs failed, trying _PDC
+    [    1.040945] RAS: Correctable Errors collector initialized.
+    [    3.662386] misc dxg: dxgk: dxgkio_is_feature_enabled: Ioctl failed: -22
+    [    3.671483] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+    [    3.672738] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+    [    3.674211] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -22
+    [    3.675507] misc dxg: dxgk: dxgkio_query_adapter_info: Ioctl failed: -2
+    [    3.758218] Failed to connect to bus: No such file or directory
+    [    6.774868] WSL (250) ERROR: CheckConnection: getaddrinfo() failed: -5
+[2025-11-07 16:41:29] INFO: No new high-priority errors.
+[2025-11-07 16:41:29] INFO: All checks OK.
